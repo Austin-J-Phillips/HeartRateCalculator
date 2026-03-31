@@ -96,6 +96,9 @@ HeartRateCalculator/
 │   ├── HeartRateTest.cs
 │   ├── HeartRate.cs
 │   ├── HeartRateCalculator.csproj
+│   
+├── Images/
+│   └── heartrate-output.png
 ```
 
 ---
