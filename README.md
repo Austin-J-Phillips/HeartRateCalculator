@@ -8,6 +8,12 @@ A C# console application that calculates a user's **age**, **maximum heart rate*
 
 ---
 
+## 📸 Example Output
+
+![Heart Rate Output](Images/heartrate-output.png)
+
+---
+
 ## 📌 Features
 
 - 🧑 Accepts user input (name and birth year)
@@ -21,6 +27,19 @@ A C# console application that calculates a user's **age**, **maximum heart rate*
   - Classes and objects (OOP)
   - Methods and encapsulation
   - Input parsing and arithmetic operations
+
+---
+
+## 🧠 Algorithm Overview
+
+This application follows a structured, object-oriented approach to calculate heart rate metrics based on the user’s birth year.
+
+- The user inputs their name and birth year.
+- The program creates a `HeartRate` object using the birth year.
+- Age is calculated using the current system year.
+- Maximum heart rate is computed using the formula `220 - age`.
+- Target heart rate range is calculated as 50%–85% of the maximum heart rate.
+- Results are formatted and displayed to the user.
 
 ---
 
@@ -85,7 +104,6 @@ HeartRateCalculator/
 
 * Assumes valid numeric input
 * No input validation implemented
-* Only valid for Gregorian calendar years (1583+)
 
 ---
 
@@ -95,13 +113,12 @@ HeartRateCalculator/
 * [ ] Loop for multiple calculations
 * [ ] Convert to GUI (WinForms or WPF)
 * [ ] Add unit testing
-* [ ] Refactor into methods / OOP structure
 
 ---
 
 ## 🔗 Repository
 
-
+https://github.com/Austin-J-Phillips/HeartRateCalculator
 
 ---
 
